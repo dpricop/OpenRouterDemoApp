@@ -1,0 +1,2 @@
+GET https://openrouter.ai/api/v1/models
+Authorization: Bearer YOUR_API_KEY
